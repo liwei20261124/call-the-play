@@ -1,0 +1,4 @@
+.demo-signal { display: flex; justify-content: center; }
+.demo-signal .signal-card { width: 100px; height: 100px; border-radius: 17px; gap: 2px; }
+.demo-signal .signal-card .shape { font-size: 34px; }
+.demo-signal .signal-card .signal-name, .demo-signal .signal-card .signal-dir { font-size: 9px; }
