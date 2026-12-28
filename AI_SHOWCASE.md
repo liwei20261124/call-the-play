@@ -6,9 +6,13 @@ Build a polished, accessible, fast-paced browser booth game for the Event Mini G
 
 ## JetBrains Air + Junie
 
-The project describes itself as built with JetBrains Air + Junie. The available record does not establish the individual earlier Junie tasks, human interventions, or IDE actions.
+### Task 1: Build the game
 
-For this gap-filling task, the human requested a Pages deployment workflow, a project-site base path, documentation, and a non-breaking dependency audit. Junie added the workflow, configured the base path, updated the documentation, ran the audit fix, and verified the tests and build. No human review or code changes during this task are established by the available record.
+Junie built the game in 16 files. A human reviewed the work and approved creation and merging of [PR #1](https://github.com/liwei20261124/call-the-play/pull/1), merged as `3682729`.
+
+### Task 2: Fill deployment and documentation gaps
+
+The human requested a Pages deployment workflow, a project-site base path, documentation, and a non-breaking dependency audit. Junie added the workflow, configured Vite's base path as `/call-the-play/`, updated the documentation, ran the audit fix, and verified the tests and build. A human reviewed the work and approved creation and merging of [PR #2](https://github.com/liwei20261124/call-the-play/pull/2), merged as `d822038`.
 
 ## The result
 
@@ -18,5 +22,6 @@ CALL THE PLAY! uses TypeScript and Vite for a three-round signal-matching game. 
 
 - `npm test` passed 18 tests across two files, and `npm run build` passed. The generated `dist/index.html` referenced JS and CSS under `/call-the-play/assets/`.
 - `npm audit --omit=dev` reported zero vulnerabilities. After `npm audit fix`, three development-dependency vulnerabilities remained: one moderate and two critical; the reported fix requires a breaking upgrade to Vitest 5.1.2.
-- A live deployment has not been verified; GitHub Pages must be configured with Source set to GitHub Actions. Local scores depend on browser storage, and offline reloads are not guaranteed.
-- No screenshots or detailed interaction transcript are available as evidence for additional claims.
+- The [live demo](https://liwei20261124.github.io/call-the-play/) is deployed and verified. GitHub Pages Source was set to GitHub Actions and the deploy workflow completed successfully. In a browser play-test, the game started at Round 01/03, a signal card appeared, and holding on a SILENT decoy was judged GOOD HOLD for +150 points.
+- Local scores depend on browser storage, and offline reloads are not guaranteed.
+- A demo video and Devpost submission are planned for January.
