@@ -4,7 +4,7 @@ A quick-fire signal-calling booth game. Read the signal, make the call, and keep
 
 ## Live demo
 
-The expected GitHub Pages address is https://liwei20261124.github.io/call-the-play/; deployment availability has not been verified.
+The live demo is deployed and verified at https://liwei20261124.github.io/call-the-play/.
 
 ## How to play
 
